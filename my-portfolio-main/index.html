@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ADE Portfolio</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              cyan: "#22D3EE",
+              gold: "#D4AF37",
+              soft: "#A1A1AA",
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      body {
+        background: radial-gradient(circle at top, #0b1020, #05060a);
+        color: white;
+      }
+
+      
+      .glass {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(16px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      
+      .reveal {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: 1s ease;
+      }
+      .reveal.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      
+      .profile {
+        width: 220px;
+        height: 220px;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 2px solid #22d3ee;
+        animation: float 4s ease-in-out infinite;
+      }
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+
+      
+      .active {
+        color: #22d3ee;
+        transform: scale(1.2);
+      }
+
+      
+      .mobile-nav {
+        backdrop-filter: blur(18px);
+      }
+    </style>
+  </head>
+
+  <body>
+    
+    <div
+      class="fixed left-6 top-1/2 -translate-y-1/2 hidden md:flex flex-col gap-6 z-50">
+      <a href="#hero" class="nav glass p-3 rounded-xl"
+        ><i data-lucide="home"></i
+      ></a>
+      <a href="#about" class="nav glass p-3 rounded-xl"
+        ><i data-lucide="user"></i
+      ></a>
+      <a href="#services" class="nav glass p-3 rounded-xl"
+        ><i data-lucide="sparkles"></i
+      ></a>
+      <a href="#projects" class="nav glass p-3 rounded-xl"
+        ><i data-lucide="briefcase"></i
+      ></a>
+      <a href="#skills" class="nav glass p-3 rounded-xl"
+        ><i data-lucide="code"></i
+      ></a>
+      <a href="#timeline" class="nav glass p-3 rounded-xl"
+        ><i data-lucide="trending-up"></i
+      ></a>
+      <a href="#contact" class="nav glass p-3 rounded-xl"
+        ><i data-lucide="mail"></i
+      ></a>
+    </div>
+
+    
+    <div
+      class="fixed bottom-4 left-1/2 -translate-x-1/2 md:hidden flex gap-4 px-5 py-3 rounded-full glass mobile-nav z-50">
+      <a href="#hero" class="nav"><i data-lucide="home"></i></a>
+      <a href="#about" class="nav"><i data-lucide="user"></i></a>
+      <a href="#projects" class="nav"><i data-lucide="briefcase"></i></a>
+      <a href="#skills" class="nav"><i data-lucide="code"></i></a>
+      <a href="#contact" class="nav"><i data-lucide="mail"></i></a>
+    </div>
+
+   
+<div class="flex flex-col items-center pt-10">
+
+  <div class="profile">
+    <img src="./my portfolio/image/IMG_8331.jpg" class="w-full h-full object-cover"/>
+  </div>
+
+  
+  <h2 class="mt-4 text-xl font-semibold tracking-widest">
+    ADEBAYO DAVID AMOS
+  </h2>
+
+  <p class="text-soft text-sm mt-1 tracking-[0.3em]">
+    FRONTEND DEVELOPER
+  </p>
+
+</div>
+
+    
+    <section
+      id="hero"
+      class="min-h-[70vh] flex items-center justify-center px-6">
+      <div class="text-center reveal">
+        <p class="text-cyan tracking-[0.4em] uppercase text-sm">
+          Frontend Developer
+        </p>
+
+        <h1 class="text-5xl font-bold mt-6">
+          Building <span class="text-cyan">scalable web applications</span>
+        </h1>
+
+        <p class="text-soft mt-6 max-w-xl mx-auto">
+          SaaS platforms, APIs, payment systems, and modern UI experiences built
+          for production.
+        </p>
+      </div>
+    </section>
+
+    
+    <section id="about" class="py-28 max-w-5xl mx-auto px-6 reveal">
+      <h2 class="text-3xl font-bold text-gold">About Me</h2>
+
+      <p class="mt-6 text-soft leading-loose">
+        Frontend developer focused on building real-world, scalable, and
+        high-performance web applications within the React ecosystem. I
+        specialize in translating complex ideas into clean, intuitive, and
+        responsive user interfaces that deliver smooth user experiences across
+        all devices. My work goes beyond UI — I actively integrate APIs, manage
+        backend communication, and structure applications for scalability,
+        maintainability, and performance. I enjoy building systems that are not
+        just visually appealing but also functionally strong and
+        production-ready. I have experience working with modern web technologies
+        such as React, TypeScript, Tailwind CSS, and JavaScript, along with
+        backend tools like Node.js and Express for full-stack integration. I
+        also work with payment systems like Paystack, authentication flows, and
+        RESTful APIs to build complete, real-world solutions.
+      </p>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-28 max-w-6xl mx-auto px-6 reveal">
+      <h2 class="text-3xl font-bold mb-10">Services</h2>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="glass p-6 rounded-2xl">
+          <i data-lucide="layout"></i>
+          <h3 class="mt-4 font-semibold">Frontend Development</h3>
+          <p class="text-soft text-sm">React, Tailwind, UI systems</p>
+        </div>
+
+        <div class="glass p-6 rounded-2xl">
+          <i data-lucide="database"></i>
+          <h3 class="mt-4 font-semibold">API Integration</h3>
+          <p class="text-soft text-sm">REST APIs & authentication systems</p>
+        </div>
+
+        <div class="glass p-6 rounded-2xl">
+          <i data-lucide="cloud"></i>
+          <h3 class="mt-4 font-semibold">Deployment</h3>
+          <p class="text-soft text-sm">Vercel, Netlify, GitHub hosting</p>
+        </div>
+
+        <div class="glass p-6 rounded-2xl">
+          <i data-lucide="github"></i>
+          <h3 class="mt-4 font-semibold">GitHub Workflow</h3>
+          <p class="text-soft text-sm">Version control & collaboration</p>
+        </div>
+
+        <div class="glass p-6 rounded-2xl">
+          <i data-lucide="server"></i>
+          <h3 class="mt-4 font-semibold">Backend Hosting</h3>
+          <p class="text-soft text-sm">Node.js, Render, VPS systems</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="projects" class="py-28 max-w-6xl mx-auto px-6 reveal">
+      <h2 class="text-3xl font-bold mb-10 text-gold">Projects</h2>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        
+        <div class="glass p-6 rounded-2xl">
+          <h3 class="font-semibold">Credixa</h3>
+          <p class="text-soft text-sm mt-2">
+            SaaS platform with Paystack integration for payments &
+            recommendation letters.
+          </p>
+          <p class="text-cyan text-xs mt-2">
+            Astro • Tailwind • Node.js • Paystack
+          </p>
+          <a
+            href="http://credixa.name.ng"
+            class="inline-block mt-4 bg-cyan text-black px-4 py-2 rounded-xl"
+            >Visit</a
+          >
+        </div>
+
+        
+        <div class="glass p-6 rounded-2xl">
+          <h3 class="font-semibold">Crexiaplug</h3>
+          <p class="text-soft text-sm mt-2">
+            Full-stack marketplace system with authentication & payments.
+          </p>
+          <p class="text-cyan text-xs mt-2">
+            TypeScript • Tailwind • Node • Express • Paystack
+          </p>
+          <a
+            href="#"
+            class="inline-block mt-4 bg-cyan text-black px-4 py-2 rounded-xl"
+            >Demo</a
+          >
+        </div>
+
+        
+        <div class="glass p-6 rounded-2xl">
+          <h3 class="font-semibold">Portfolio</h3>
+          <p class="text-soft text-sm mt-2">
+            Personal portfolio built for UI practice & branding.
+          </p>
+          <p class="text-cyan text-xs mt-2">HTML • Tailwind • JavaScript</p>
+          <a
+            href="#"
+            class="inline-block mt-4 bg-cyan text-black px-4 py-2 rounded-xl"
+            >Demo</a
+          >
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="skills" class="py-28 max-w-6xl mx-auto px-6 reveal">
+      <h2 class="text-3xl font-bold mb-10">Skills</h2>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="glass p-4 text-center rounded-xl hover:bg-cyan">
+          <i data-lucide="code"></i>
+          <p>HTML</p>
+        </div>
+        <div class="glass p-4 text-center rounded-xl hover:bg-cyan">
+          <i data-lucide="palette"></i>
+          <p>CSS</p>
+        </div>
+        <div class="glass p-4 text-center rounded-xl hover:bg-cyan">
+          <i data-lucide="wind"></i>
+          <p>Tailwind</p>
+        </div>
+        <div class="glass p-4 text-center rounded-xl hover:bg-cyan">
+          <i data-lucide="cpu"></i>
+          <p>JavaScript</p>
+        </div>
+        <div class="glass p-4 text-center rounded-xl hover:bg-cyan">
+          <i data-lucide="file-code"></i>
+          <p>TypeScript</p>
+        </div>
+        <div class="glass p-4 text-center rounded-xl hover:bg-cyan">
+          <i data-lucide="atom"></i>
+          <p>React</p>
+        </div>
+        <div class="glass p-4 text-center rounded-xl hover:bg-cyan">
+          <i data-lucide="github"></i>
+          <p>GitHub</p>
+        </div>
+        <div class="glass p-4 text-center rounded-xl hover:bg-cyan">
+          <i data-lucide="cloud"></i>
+          <p>Deployment</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="timeline" class="py-28 max-w-5xl mx-auto px-6 reveal">
+      <h2 class="text-3xl font-bold mb-10 text-cyan">Journey</h2>
+
+      <div class="space-y-8 border-l border-white/10 pl-6">
+        <div><h3 class="font-semibold">2022 - Started Web Development</h3></div>
+
+        <div>
+          <h3 class="font-semibold">2023 - Cephas ICT</h3>
+          <p class="text-soft text-sm">Frontend Developer & Tutor</p>
+        </div>
+
+        <div>
+          <h3 class="font-semibold">2024 - Devgram Company</h3>
+          <p class="text-soft text-sm">Frontend Developer & Tutor</p>
+        </div>
+
+        <div>
+          <h3 class="font-semibold">2025 - SaaS Development Era</h3>
+          <p class="text-soft text-sm">APIs, payments & deployment systems</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section
+      id="contact"
+      class="py-28 text-center reveal border-t border-white/10">
+      <h2 class="text-3xl font-bold text-gold">Let’s Work Together</h2>
+
+      <div class="mt-6 flex justify-center gap-4">
+        <a
+          href="mailto:amosdavid674@gmail.com"
+          class="glass px-5 py-3 rounded-xl border border-cyan"
+          >Email</a
+        >
+        <a
+          href="https://wa.me/2348105965059"
+          class="glass border border-cyan text-white px-5 py-3 rounded-xl"
+          >WhatsApp</a
+        >
+        <a
+          href="#"
+          class="glass border border-cyan text-white px-5 py-3 rounded-xl"
+          >Download Resume</a
+        >
+      </div>
+    </section>
+
+    <script>
+      lucide.createIcons();
+
+      
+      const obs = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) e.target.classList.add("show");
+        });
+      });
+      document.querySelectorAll(".reveal").forEach((el) => obs.observe(el));
+
+      
+      const sections = document.querySelectorAll("section");
+      const navs = document.querySelectorAll(".nav");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              navs.forEach((n) => n.classList.remove("active"));
+              document
+                .querySelectorAll(`a[href="#${entry.target.id}"]`)
+                .forEach((a) => a.classList.add("active"));
+            }
+          });
+        },
+        { threshold: 0.6 },
+      );
+
+      sections.forEach((sec) => observer.observe(sec));
+    </script>
+  </body>
+</html>
